@@ -1,0 +1,7 @@
+# Robots.txt for Mhlanga Interiors (Mahikeng / Mafikeng, North West)
+# Replace https://www.mhlangainteriors.co.za with your live domain before deploying.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mhlangainteriors.co.za/sitemap.xml
